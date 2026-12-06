@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<varmap>
+    <relative_path relative_path="globals">
+        <filename filename="Visual.xtg"/>
+        <filename filename="Text.stv"/>
+    </relative_path>
+    <relative_path relative_path="ladderdiagram">
+        <filename filename="Main Ladder.xdd">
+            <variable tag="Fault_Latch">
+                <memory poucallindex="33" offset="32" bitsize="1" bit="0"/>
+            </variable>
+            <variable tag="Flash">
+                <memory poucallindex="33" offset="32" bitsize="1" bit="7"/>
+            </variable>
+            <variable tag="Flash_Enable">
+                <memory poucallindex="33" offset="32" bitsize="1" bit="6"/>
+            </variable>
+            <variable tag="Manual_Mode">
+                <memory poucallindex="33" offset="32" bitsize="1" bit="1"/>
+            </variable>
+            <variable tag="Manual_Run">
+                <memory poucallindex="33" offset="32" bitsize="1" bit="3"/>
+            </variable>
+            <variable tag="Run_Latch">
+                <memory poucallindex="33" offset="32" bitsize="1" bit="2"/>
+            </variable>
+            <variable tag="Running">
+                <memory poucallindex="33" offset="32" bitsize="1" bit="4"/>
+            </variable>
+            <variable tag="Stopping">
+                <memory poucallindex="33" offset="32" bitsize="1" bit="5"/>
+            </variable>
+            <variable tag="TON_INST_0">
+                <memory poucallindex="33" offset="0" bitsize="128" bit="0"/>
+            </variable>
+            <variable tag="TON_INST_1">
+                <memory poucallindex="33" offset="16" bitsize="128" bit="0"/>
+            </variable>
+        </filename>
+    </relative_path>
+</varmap>

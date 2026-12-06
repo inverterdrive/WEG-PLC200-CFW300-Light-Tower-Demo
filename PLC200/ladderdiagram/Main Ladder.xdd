@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<LADDER xmlns:ns2="http://initialvariable.xmlclasses.xmleqmtapi.wps.weg.net/txt" revision="5">
+    <VARIABLE tag="Fault_Latch" datatype="BOOL" initialvalue="0" value="" at="" address="" group="LOCAL" bit="" size="0" var_instance="false" var_struct="false" variableTooltip="" parameterId="">
+        <ns2:variable_text text="">
+            <ns2:variable_language language="en" text=""/>
+        </ns2:variable_text>
+    </VARIABLE>
+    <VARIABLE tag="Manual_Mode" datatype="BOOL" initialvalue="0" value="" at="" address="" group="LOCAL" bit="" size="0" var_instance="false" var_struct="false" variableTooltip="" parameterId="">
+        <ns2:variable_text text="">
+            <ns2:variable_language language="en" text=""/>
+        </ns2:variable_text>
+    </VARIABLE>
+    <VARIABLE tag="Run_Latch" datatype="BOOL" initialvalue="0" value="" at="" address="" group="LOCAL" bit="" size="0" var_instance="false" var_struct="false" variableTooltip="" parameterId="">
+        <ns2:variable_text text="">
+            <ns2:variable_language language="en" text=""/>
+        </ns2:variable_text>
+    </VARIABLE>
+    <VARIABLE tag="Manual_Run" datatype="BOOL" initialvalue="0" value="" at="" address="" group="LOCAL" bit="" size="0" var_instance="false" var_struct="false" variableTooltip="" parameterId="">
+        <ns2:variable_text text="">
+            <ns2:variable_language language="en" text=""/>
+        </ns2:variable_text>
+    </VARIABLE>
+    <VARIABLE tag="Running" datatype="BOOL" initialvalue="0" value="" at="" address="" group="LOCAL" bit="" size="0" var_instance="false" var_struct="false" variableTooltip="" parameterId="">
+        <ns2:variable_text text="">
+            <ns2:variable_language language="en" text=""/>
+        </ns2:variable_text>
+    </VARIABLE>
+    <VARIABLE tag="Stopping" datatype="BOOL" initialvalue="0" value="" at="" address="" group="LOCAL" bit="" size="0" var_instance="false" var_struct="false" variableTooltip="" parameterId="">
+        <ns2:variable_text text="">
+            <ns2:variable_language language="en" text=""/>
+        </ns2:variable_text>
+    </VARIABLE>
+    <VARIABLE tag="Flash_Enable" datatype="BOOL" initialvalue="0" value="" at="" address="" group="LOCAL" bit="" size="0" var_instance="false" var_struct="false" variableTooltip="" parameterId="">
+        <ns2:variable_text text="">
+            <ns2:variable_language language="en" text=""/>
+        </ns2:variable_text>
+    </VARIABLE>
+    <VARIABLE tag="Flash" datatype="BOOL" initialvalue="0" value="" at="" address="" group="LOCAL" bit="" size="0" var_instance="false" var_struct="false" variableTooltip="" parameterId="">
+        <ns2:variable_text text="">
+            <ns2:variable_language language="en" text=""/>
+        </ns2:variable_text>
+    </VARIABLE>
+    <VARIABLE tag="TON_INST_0" datatype="TON" initialvalue="" value="" at="" address="" group="LOCAL" bit="" size="0" var_instance="true" var_struct="false" variableTooltip="" parameterId="">
+        <ns2:variable_text text="">
+            <ns2:variable_language language="en" text=""/>
+        </ns2:variable_text>
+    </VARIABLE>
+    <VARIABLE tag="TON_INST_1" datatype="TON" initialvalue="" value="" at="" address="" group="LOCAL" bit="" size="0" var_instance="true" var_struct="false" variableTooltip="" parameterId="">
+        <ns2:variable_text text="">
+            <ns2:variable_language language="en" text=""/>
+        </ns2:variable_text>
+    </VARIABLE>
+    <RUNG strName="Latch Fault" strComment="">
+        <ELEMENT strElementType="INPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="CONTACT" strLadderType="FB_NOCONTACT" strArguments="DI3 " strArgSeparator=""/>
+        </ELEMENT>
+        <ELEMENT strElementType="OUTPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="COIL" strLadderType="FB_SETCOIL" strArguments="Fault_Latch " strArgSeparator=""/>
+        </ELEMENT>
+    </RUNG>
+    <RUNG strName="Reset Fault" strComment="" booleanCommented="false">
+        <ELEMENT strElementType="INPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="CONTACT" strLadderType="FB_NOCONTACT" strArguments="DI4 " strArgSeparator=""/>
+            <ELEMENT strElementType="CONTACT" strLadderType="FB_NCCONTACT" strArguments="DI3 " strArgSeparator=""/>
+        </ELEMENT>
+        <ELEMENT strElementType="OUTPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="COIL" strLadderType="FB_RESETCOIL" strArguments="Fault_Latch " strArgSeparator=""/>
+        </ELEMENT>
+    </RUNG>
+    <RUNG strName="Manual Mode" strComment="" booleanCommented="false">
+        <ELEMENT strElementType="INPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="CONTACT" strLadderType="FB_NOCONTACT" strArguments="DI5 " strArgSeparator=""/>
+        </ELEMENT>
+        <ELEMENT strElementType="OUTPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="COIL" strLadderType="FB_DIRECTCOIL" strArguments="Manual_Mode " strArgSeparator=""/>
+        </ELEMENT>
+    </RUNG>
+    <RUNG strName="Reset Run_Latch on Manual Mode" strComment="" booleanCommented="false">
+        <ELEMENT strElementType="INPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="CONTACT" strLadderType="FB_NOCONTACT" strArguments="Manual_Mode " strArgSeparator=""/>
+        </ELEMENT>
+        <ELEMENT strElementType="OUTPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="COIL" strLadderType="FB_RESETCOIL" strArguments="Run_Latch " strArgSeparator=""/>
+        </ELEMENT>
+    </RUNG>
+    <RUNG strName="Start Request (Manual)" strComment="" booleanCommented="false">
+        <ELEMENT strElementType="INPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="CONTACT" strLadderType="FB_NOCONTACT" strArguments="Manual_Mode " strArgSeparator=""/>
+            <ELEMENT strElementType="CONTACT" strLadderType="FB_NOCONTACT" strArguments="DI1 " strArgSeparator=""/>
+            <ELEMENT strElementType="CONTACT" strLadderType="FB_NOCONTACT" strArguments="DI2 " strArgSeparator=""/>
+            <ELEMENT strElementType="CONTACT" strLadderType="FB_NCCONTACT" strArguments="Fault_Latch " strArgSeparator=""/>
+        </ELEMENT>
+        <ELEMENT strElementType="OUTPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="COIL" strLadderType="FB_DIRECTCOIL" strArguments="Manual_Run " strArgSeparator=""/>
+        </ELEMENT>
+    </RUNG>
+    <RUNG strName="Start Request Latch (Auto)" strComment="" booleanCommented="false">
+        <ELEMENT strElementType="INPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="CONTACT" strLadderType="FB_NCCONTACT" strArguments="Manual_Mode " strArgSeparator=""/>
+            <ELEMENT strElementType="CONTACT" strLadderType="FB_NOCONTACT" strArguments="DI1 " strArgSeparator=""/>
+            <ELEMENT strElementType="CONTACT" strLadderType="FB_NOCONTACT" strArguments="DI2 " strArgSeparator=""/>
+            <ELEMENT strElementType="CONTACT" strLadderType="FB_NCCONTACT" strArguments="Fault_Latch " strArgSeparator=""/>
+        </ELEMENT>
+        <ELEMENT strElementType="OUTPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="COIL" strLadderType="FB_SETCOIL" strArguments="Run_Latch " strArgSeparator=""/>
+        </ELEMENT>
+    </RUNG>
+    <RUNG strName="Stop Request" strComment="" booleanCommented="false">
+        <ELEMENT strElementType="INPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="PARALLEL" strArguments="" strArgSeparator="">
+                <ELEMENT strElementType="CONTACT" strLadderType="FB_NCCONTACT" strArguments="DI2 " strArgSeparator=""/>
+                <ELEMENT strElementType="CONTACT" strLadderType="FB_NOCONTACT" strArguments="Fault_Latch " strArgSeparator=""/>
+            </ELEMENT>
+        </ELEMENT>
+        <ELEMENT strElementType="OUTPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="COIL" strLadderType="FB_RESETCOIL" strArguments="Run_Latch " strArgSeparator=""/>
+        </ELEMENT>
+    </RUNG>
+    <RUNG strName="Drive Run Output (to drive)" strComment="" booleanCommented="false">
+        <ELEMENT strElementType="INPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="PARALLEL" strArguments="" strArgSeparator="">
+                <ELEMENT strElementType="CONTACT" strLadderType="FB_NOCONTACT" strArguments="Run_Latch " strArgSeparator=""/>
+                <ELEMENT strElementType="CONTACT" strLadderType="FB_NOCONTACT" strArguments="Manual_Run " strArgSeparator=""/>
+            </ELEMENT>
+            <ELEMENT strElementType="CONTACT" strLadderType="FB_NCCONTACT" strArguments="Fault_Latch " strArgSeparator=""/>
+        </ELEMENT>
+        <ELEMENT strElementType="OUTPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="COIL" strLadderType="FB_DIRECTCOIL" strArguments="DO1 " strArgSeparator=""/>
+        </ELEMENT>
+    </RUNG>
+    <RUNG strName="Drive Running Input (from drive)" strComment="" booleanCommented="false">
+        <ELEMENT strElementType="INPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="CONTACT" strLadderType="FB_NOCONTACT" strArguments="DI6 " strArgSeparator=""/>
+        </ELEMENT>
+        <ELEMENT strElementType="OUTPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="COIL" strLadderType="FB_DIRECTCOIL" strArguments="Running " strArgSeparator=""/>
+        </ELEMENT>
+    </RUNG>
+    <RUNG strName="Stopping" strComment="" booleanCommented="false">
+        <ELEMENT strElementType="INPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="CONTACT" strLadderType="FB_NCCONTACT" strArguments="Run_Latch " strArgSeparator=""/>
+            <ELEMENT strElementType="CONTACT" strLadderType="FB_NCCONTACT" strArguments="Manual_Mode " strArgSeparator=""/>
+            <ELEMENT strElementType="CONTACT" strLadderType="FB_NOCONTACT" strArguments="Running " strArgSeparator=""/>
+        </ELEMENT>
+        <ELEMENT strElementType="OUTPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="COIL" strLadderType="FB_DIRECTCOIL" strArguments="Stopping " strArgSeparator=""/>
+        </ELEMENT>
+    </RUNG>
+    <RUNG strName="Enable Flash for Fault or when Stopping" strComment="" booleanCommented="false">
+        <ELEMENT strElementType="INPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="PARALLEL" strArguments="" strArgSeparator="">
+                <ELEMENT strElementType="CONTACT" strLadderType="FB_NOCONTACT" strArguments="Stopping " strArgSeparator=""/>
+                <ELEMENT strElementType="CONTACT" strLadderType="FB_NOCONTACT" strArguments="Fault_Latch " strArgSeparator=""/>
+            </ELEMENT>
+        </ELEMENT>
+        <ELEMENT strElementType="OUTPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="COIL" strLadderType="FB_DIRECTCOIL" strArguments="Flash_Enable " strArgSeparator=""/>
+        </ELEMENT>
+    </RUNG>
+    <RUNG strName="Green Light" strComment="" booleanCommented="false">
+        <ELEMENT strElementType="INPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="CONTACT" strLadderType="FB_NOCONTACT" strArguments="Running " strArgSeparator=""/>
+        </ELEMENT>
+        <ELEMENT strElementType="OUTPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="COIL" strLadderType="FB_DIRECTCOIL" strArguments="DO101 " strArgSeparator=""/>
+        </ELEMENT>
+    </RUNG>
+    <RUNG strName="Amber Light" strComment="" booleanCommented="false">
+        <ELEMENT strElementType="INPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="PARALLEL" strArguments="" strArgSeparator="">
+                <ELEMENT strElementType="SERIES" strArguments="" strArgSeparator="">
+                    <ELEMENT strElementType="CONTACT" strLadderType="FB_NOCONTACT" strArguments="Stopping " strArgSeparator=""/>
+                    <ELEMENT strElementType="CONTACT" strLadderType="FB_NOCONTACT" strArguments="Flash " strArgSeparator=""/>
+                </ELEMENT>
+                <ELEMENT strElementType="CONTACT" strLadderType="FB_NOCONTACT" strArguments="Manual_Mode " strArgSeparator=""/>
+            </ELEMENT>
+        </ELEMENT>
+        <ELEMENT strElementType="OUTPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="COIL" strLadderType="FB_DIRECTCOIL" strArguments="DO102 " strArgSeparator=""/>
+        </ELEMENT>
+    </RUNG>
+    <RUNG strName="Red Light" strComment="" booleanCommented="false">
+        <ELEMENT strElementType="INPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="CONTACT" strLadderType="FB_NOCONTACT" strArguments="Fault_Latch " strArgSeparator=""/>
+            <ELEMENT strElementType="CONTACT" strLadderType="FB_NOCONTACT" strArguments="Flash " strArgSeparator=""/>
+        </ELEMENT>
+        <ELEMENT strElementType="OUTPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="COIL" strLadderType="FB_DIRECTCOIL" strArguments="DO103 " strArgSeparator=""/>
+        </ELEMENT>
+    </RUNG>
+    <RUNG strName="Flash On" strComment="" booleanCommented="false">
+        <ELEMENT strElementType="INPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="CONTACT" strLadderType="FB_NOCONTACT" strArguments="Flash_Enable " strArgSeparator=""/>
+            <ELEMENT strElementType="CONTACT" strLadderType="FB_NCCONTACT" strArguments="Flash " strArgSeparator=""/>
+        </ELEMENT>
+        <ELEMENT strElementType="OUTPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="SERIES" strArguments="" strArgSeparator="">
+                <ELEMENT strElementType="FUNCTION" strLadderType="FB_TON_V2" strArguments="500 1=Millisecond $DUMMY " strArgSeparator="" strInstance="TON_INST_0"/>
+                <ELEMENT strElementType="COIL" strLadderType="FB_SETCOIL" strArguments="Flash " strArgSeparator=""/>
+            </ELEMENT>
+        </ELEMENT>
+    </RUNG>
+    <RUNG strName="Flash Off" strComment="" booleanCommented="false">
+        <ELEMENT strElementType="INPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="CONTACT" strLadderType="FB_NOCONTACT" strArguments="Flash_Enable " strArgSeparator=""/>
+            <ELEMENT strElementType="CONTACT" strLadderType="FB_NOCONTACT" strArguments="Flash " strArgSeparator=""/>
+        </ELEMENT>
+        <ELEMENT strElementType="OUTPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="SERIES" strArguments="" strArgSeparator="">
+                <ELEMENT strElementType="FUNCTION" strLadderType="FB_TON_V2" strArguments="500 1=Millisecond $DUMMY " strArgSeparator="" strInstance="TON_INST_1"/>
+                <ELEMENT strElementType="COIL" strLadderType="FB_RESETCOIL" strArguments="Flash " strArgSeparator=""/>
+            </ELEMENT>
+        </ELEMENT>
+    </RUNG>
+    <RUNG strName="Flash Reset" strComment="" booleanCommented="false">
+        <ELEMENT strElementType="INPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="CONTACT" strLadderType="FB_NCCONTACT" strArguments="Flash_Enable " strArgSeparator=""/>
+        </ELEMENT>
+        <ELEMENT strElementType="OUTPUT" strArguments="" strArgSeparator="">
+            <ELEMENT strElementType="COIL" strLadderType="FB_RESETCOIL" strArguments="Flash " strArgSeparator=""/>
+        </ELEMENT>
+    </RUNG>
+</LADDER>

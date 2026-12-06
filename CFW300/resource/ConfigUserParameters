@@ -1,0 +1,603 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<config_user_parameters xmlns:ns2="http://initialvariable.xmlclasses.xmleqmtapi.wps.weg.net/txt" revision="5">
+    <config_user_parameter parameter_ref="P910" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="true" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 1">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 1"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 1"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 1"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P911" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="true" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 2">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 2"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 2"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 2"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P912" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="true" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 3">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 3"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 3"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 3"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P913" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="true" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 4">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 4"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 4"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 4"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P914" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="true" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 5">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 5"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 5"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 5"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P915" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="true" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 6">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 6"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 6"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 6"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P916" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="true" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 7">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 7"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 7"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 7"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P917" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="true" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 8">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 8"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 8"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 8"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P918" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="true" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 9">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 9"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 9"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 9"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P919" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="true" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 10">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 10"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 10"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 10"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P920" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 11">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 11"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 11"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 11"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P921" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 12">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 12"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 12"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 12"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P922" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 13">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 13"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 13"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 13"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P923" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 14">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 14"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 14"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 14"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P924" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 15">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 15"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 15"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 15"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P925" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 16">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 16"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 16"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 16"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P926" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 17">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 17"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 17"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 17"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P927" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 18">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 18"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 18"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 18"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P928" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 19">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 19"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 19"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 19"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P929" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 20">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 20"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 20"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 20"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P930" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 21">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 21"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 21"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 21"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P931" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 22">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 22"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 22"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 22"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P932" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 23">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 23"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 23"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 23"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P933" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 24">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 24"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 24"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 24"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P934" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 25">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 25"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 25"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 25"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P935" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 26">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 26"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 26"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 26"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P936" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 27">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 27"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 27"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 27"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P937" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 28">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 28"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 28"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 28"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P938" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 29">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 29"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 29"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 29"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P939" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 30">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 30"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 30"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 30"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P940" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 31">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 31"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 31"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 31"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P941" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 32">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 32"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 32"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 32"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P942" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 33">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 33"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 33"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 33"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P943" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 34">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 34"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 34"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 34"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P944" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 35">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 35"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 35"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 35"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P945" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 36">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 36"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 36"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 36"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P946" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 37">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 37"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 37"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 37"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P947" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 38">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 38"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 38"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 38"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P948" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 39">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 39"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 39"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 39"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P949" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 40">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 40"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 40"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 40"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P950" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 41">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 41"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 41"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 41"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P951" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 42">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 42"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 42"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 42"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P952" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 43">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 43"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 43"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 43"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P953" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 44">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 44"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 44"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 44"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P954" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 45">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 45"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 45"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 45"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P955" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 46">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 46"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 46"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 46"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P956" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 47">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 47"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 47"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 47"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P957" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 48">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 48"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 48"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 48"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P958" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 49">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 49"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 49"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 49"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+    <config_user_parameter parameter_ref="P959" unit="" unitStr="" enum_unit="NONE" modifyOptions="WITHOUT_CONFIRMATION" decimal_digits="0" minimum="-9999" maximum="9999" default_value="0" datatype="INT" password="true" password_level="0" read_only="false" display_hmi="false" retentive="false" hexadecimal="false" motor_stopped="false" breakline="false">
+        <help_text>
+            <ns2:variable_text>
+                <ns2:variable_language language="en"/>
+            </ns2:variable_text>
+        </help_text>
+        <ns2:variable_text text="SoftPLC Parameter 50">
+            <ns2:variable_language language="pt" text="Parâmetro SoftPLC 50"/>
+            <ns2:variable_language language="es" text="Parámetro SoftPLC 50"/>
+            <ns2:variable_language language="en" text="SoftPLC Parameter 50"/>
+        </ns2:variable_text>
+    </config_user_parameter>
+</config_user_parameters>
